@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+
+    android:padding="16dp">
+
+    <!-- 🔍 Search -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="4dp"
+        android:layout_marginBottom="12dp"
+>
+
+        <SearchView
+            android:id="@+id/etSearch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:queryHint="Search habit"
+            android:iconifiedByDefault="false"
+            android:padding="12dp"/>
+    </androidx.cardview.widget.CardView>
+
+    <!-- 📋 RecyclerView -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvHabits"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingTop="8dp"
+        android:scrollbars="vertical"/>
+
+    <!-- ➕ Add Button -->
+    <Button
+        android:id="@+id/btnAddHabit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="➕ Add Habit"
+        android:layout_gravity="center"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#65DC65"
+        android:layout_marginTop="12dp"
+        android:padding="12dp"
+        android:fontFamily="sans-serif-medium"
+        android:background="@drawable/btn_rounded"/>
+
+    <!-- ℹ️ About Button -->
+    <Button
+        android:id="@+id/btnAbout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="About"
+        android:textColor="#FFFFFF"
+        app:icon="@drawable/ic_info"
+        android:backgroundTint="#B696E6"
+        android:layout_marginTop="12dp"
+        android:padding="12dp"
+        android:fontFamily="sans-serif-medium"
+        android:background="@drawable/btn_rounded"/>
+
+</LinearLayout>

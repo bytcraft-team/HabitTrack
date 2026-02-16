@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">HabitTrack</string>
+    <string name="habit_title">Titre de l\'habitude</string>
+    <string name="habit_done">Terminée</string>
+    <string name="save">Sauvegarder</string>
+    <string name="about">À propos</string>
+    <string name="dark_mode">Mode sombre</string>
+    <string name="language">Langue</string>
+    <string name="AboutApp">HabitTrack est une application qui vous aide à créer, organiser et suivre vos habitudes quotidiennes. Elle vous permet de rester motivé(e) et de visualiser votre progression facilement.</string>
+    <string name="logout">Déconnexion</string>
+</resources>
